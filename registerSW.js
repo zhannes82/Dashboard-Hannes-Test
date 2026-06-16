@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/Dashboard-Hannes-Test/sw.js', { scope: '/Dashboard-Hannes-Test/' })})}
