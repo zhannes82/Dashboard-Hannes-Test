@@ -17,8 +17,8 @@ export default defineConfig({
         background_color: '#1a1a2e',
         display: 'standalone',
         orientation: 'portrait',
-        scope: '/',
-        start_url: '/',
+        scope: '/Dashboard-Hannes-Test/',
+        start_url: '/Dashboard-Hannes-Test/',
         icons: [
           {
             src: 'icons/icon-192.png',
