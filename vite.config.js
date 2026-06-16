@@ -3,6 +3,7 @@ import react from '@vitejs/plugin-react'
 import { VitePWA } from 'vite-plugin-pwa'
 
 export default defineConfig({
+  base: '/Dashboard-Hannes-Test/',
   plugins: [
     react(),
     VitePWA({
