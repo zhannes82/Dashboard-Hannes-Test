@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  -webkit-tap-highlight-color: transparent;
+  -webkit-touch-callout: none;
+}
+
+html, body {
+  overscroll-behavior: none;
+  background-color: #1a1a2e;
+}
+
+body {
+  font-family: 'Google Sans', 'Roboto', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  padding-env: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@layer components {
+  .card {
+    @apply bg-firebase-card rounded-2xl p-4 shadow-lg;
+  }
+
+  .btn-primary {
+    @apply bg-firebase-orange text-white font-medium px-4 py-2 rounded-xl active:scale-95 transition-transform;
+  }
+
+  .nav-item {
+    @apply flex flex-col items-center gap-1 py-2 px-3 rounded-xl transition-all active:scale-95;
+  }
+
+  .metric-value {
+    @apply text-2xl font-bold text-white;
+  }
+
+  .metric-label {
+    @apply text-xs text-gray-400 font-medium uppercase tracking-wide;
+  }
+}
+
+.animate-pulse-slow {
+  animation: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #4CAF50;
+  box-shadow: 0 0 0 0 rgba(76, 175, 80, 0.4);
+  animation: status-ping 2s infinite;
+}
+
+@keyframes status-ping {
+  0% { box-shadow: 0 0 0 0 rgba(76, 175, 80, 0.4); }
+  70% { box-shadow: 0 0 0 8px rgba(76, 175, 80, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(76, 175, 80, 0); }
+}
+
+.gradient-orange {
+  background: linear-gradient(135deg, #FF6D00, #FFA000);
+}
+
+.gradient-blue {
+  background: linear-gradient(135deg, #1565C0, #1E88E5);
+}
+
+.gradient-green {
+  background: linear-gradient(135deg, #2E7D32, #43A047);
+}
+
+.gradient-purple {
+  background: linear-gradient(135deg, #6A1B9A, #8E24AA);
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
